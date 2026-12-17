@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "size": 480,
+  "title": "Swarm",
+  "palette": [
+    { "title": "Swarm 看板（在右邊開）", "command": "pane.split", "args": { "direction": "right", "mod": "swarm-board" }, "words": "swarm 蜂群 看板 board" }
+  ]
+}
